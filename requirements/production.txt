@@ -14,7 +14,7 @@ django-anymail[mailgun]==12.0  # https://github.com/anymail/django-anymail
 # DigitalOcean
 dj-database-url==2.3.0
 django-debug-toolbar==5.0.1  # https://github.com/jazzband/django-debug-toolbar
-django-extensions==3.2.3  # https://github.com/django-extensions/django-extensions
+django-extensions==4.1  # https://github.com/django-extensions/django-extensions
 
 uvicorn[standard]==0.34.0
 uvicorn-worker==0.3.0
